@@ -4,10 +4,7 @@ def durchschnitt(noten):
     return sum(noten) / len(noten)
 
 def anzahl(noten):
-    summe = 0
-    for note in noten:
-        summe += 1
-    return summe
+    return len(noten) + 1
 
 print("Durchschnitt:", durchschnitt(noten))
 print("Anzahl:", anzahl(noten))
